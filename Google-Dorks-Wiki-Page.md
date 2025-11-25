@@ -5,6 +5,6 @@ This is where I will list all Google Dorks I have found. I will try and not repe
 Let's start
 
 ### OSINT for Personal Information (phone number or mobile phone number)
-intext:"Emrah Alpa" AND (intext:"+1" OR intext:"phone" OR intext:"mobile")
+intext:"FirstName LastName" AND (intext:"+1" OR intext:"phone" OR intext:"mobile")
 
 
