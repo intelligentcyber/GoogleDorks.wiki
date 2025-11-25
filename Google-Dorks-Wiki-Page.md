@@ -5,6 +5,11 @@ This is where I will list all Google Dorks I have found. I will try and not repe
 Let's start
 
 ## OSINT for Executive PII Detection
+Do not forget to add First Name, Last Name and Company name to the start of every dork.
+E.g.
+"Michael Jackson" "Moon" site:(rocketreach.co OR hunter.io OR contactout.com OR zoominfo.com OR linkedin.com/in) (intext:"@" OR intext:"email" OR intext:"contact" OR intext:"phone" OR intext:"telefon" OR intext:"teléfono" OR intext:"telefonnummer")
+
+
 ### Personal Information (phone number or mobile phone number)
 + intext:"FirstName LastName" AND (intext:"+1" OR intext:"phone" OR intext:"mobile")
 
